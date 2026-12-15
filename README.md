@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I'm Sanjana 👋
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mgsanj/mgsanj/output/pacman-contribution-graph-dark.svg">
